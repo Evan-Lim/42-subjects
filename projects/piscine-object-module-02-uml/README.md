@@ -1,0 +1,40 @@
+# Piscine Object - Module 02 - UML
+
+[← Back to 42 Archive Index](../../README.md)
+
+| Field | Value |
+| :--- | :--- |
+| **My Status** | ⬜ Not Started |
+| **Final Score** | — |
+| **Attempts / Marked** | — / — |
+| **Slug** | `piscine-object-module-02-uml` |
+| **Track / Rank** | Outer Core — General & Specialized Outer Core |
+| **Cursus** | 42cursus |
+| **XP** | 1,890 XP |
+| **Format** | Solo |
+| **Estimated Duration** | 7 hours |
+| **Subject Version** | 1.00 |
+| **42 Skills** | — |
+| **Intra Page** | [piscine-object-module-02-uml](https://projects.intra.42.fr/projects/piscine-object-module-02-uml) |
+
+## Holy Graph Dependencies
+
+**Prerequisites:** None (entry-level node)
+
+**Unlocks:** Terminal node
+
+## Description
+
+Description This project will introduce you to UML. Keywords General Optimisation Object oriented programming UML Skills Adaptation & creativity Organization Object-oriented programming
+
+Description This project will introduce you to UML.
+
+Keywords General Optimisation Object oriented programming UML Skills Adaptation & creativity Organization Object-oriented programming
+
+## Subject Summary
+
+This document will introduce you to the basis of Universal Modeling Langage.
+
+## Subject Files
+
+- [en.subject.pdf](./en.subject.pdf)

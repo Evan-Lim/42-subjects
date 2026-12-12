@@ -1,0 +1,42 @@
+{
+  "42next-push_swap": {
+    "id": 5147975,
+    "slug": "42next-push_swap",
+    "status": "creating_group",
+    "validated": null,
+    "final_mark": null,
+    "occurrence": 0,
+    "marked_at": "",
+    "updated_at": "2026-09-28T15:14:34.451Z"
+  },
+  "42cursus-ft_printf": {
+    "id": 5134094,
+    "slug": "42cursus-ft_printf",
+    "status": "finished",
+    "validated": true,
+    "final_mark": 112,
+    "occurrence": 0,
+    "marked_at": "2026-09-24T08:36:42.508Z",
+    "updated_at": "2026-09-24T08:36:42.664Z"
+  },
+  "42cursus-get_next_line": {
+    "id": 5134093,
+    "slug": "42cursus-get_next_line",
+    "status": "finished",
+    "validated": true,
+    "final_mark": 125,
+    "occurrence": 0,
+    "marked_at": "2026-09-23T04:33:22.668Z",
+    "updated_at": "2026-09-23T04:33:22.823Z"
+  },
+  "42cursus-libft": {
+    "id": 5130250,
+    "slug": "42cursus-libft",
+    "status": "finished",
+    "validated": true,
+    "final_mark": 100,
+    "occurrence": 0,
+    "marked_at": "2026-09-22T07:04:13.029Z",
+    "updated_at": "2026-09-22T07:04:13.159Z"
+  }
+}
